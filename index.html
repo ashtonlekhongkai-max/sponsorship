@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sponsored By Ashton</title>
+
+<style>
+    body{
+        margin:0;
+        background: linear-gradient(135deg,#0c0f1a,#1c2447,#6100ff);
+        font-family: "Segoe UI", sans-serif;
+        color:white;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+
+    .card{
+        background: rgba(255,255,255,0.07);
+        border:1px solid rgba(255,255,255,0.25);
+        backdrop-filter: blur(10px);
+        border-radius:20px;
+        width:80%;
+        max-width:900px;
+        padding:40px;
+        text-align:center;
+        box-shadow:0 0 30px rgba(0,0,0,0.5);
+        animation:fadeIn 1.6s ease-out;
+    }
+
+    h1{
+        font-size:45px;
+        font-weight:800;
+        letter-spacing:3px;
+        text-shadow:0 0 20px #b400ff;
+        margin-bottom:5px;
+    }
+    h3{
+        font-weight:300;
+        opacity:.85;
+        margin-top:5px;
+        letter-spacing:2px;
+    }
+
+    .row{
+        display:flex;
+        justify-content:space-between;
+        flex-wrap:wrap;
+        margin-top:35px;
+    }
+
+    .item{
+        width:30%;
+        min-width:200px;
+        background:rgba(255,255,255,0.05);
+        padding:18px;
+        border-radius:14px;
+        margin-bottom:18px;
+        border:1px solid rgba(255,255,255,0.12);
+        transition:.3s;
+    }
+    .item:hover{
+        transform:scale(1.05);
+        box-shadow:0 0 20px #9400ff;
+    }
+
+    .badge{
+        font-weight:600;
+        font-size:17px;
+        margin-bottom:8px;
+        color:#e56eff;
+    }
+    p{opacity:0.9; font-size:15px; line-height:1.55;}
+
+    .proceed-btn{
+        margin-top:35px;
+        padding:15px 35px;
+        font-size:18px;
+        font-weight:600;
+        color:#fff;
+        background: #b400ff;
+        border:none;
+        border-radius:12px;
+        cursor:pointer;
+        text-decoration:none;
+        transition:.3s;
+        display:inline-block;
+        box-shadow:0 0 15px rgba(180,0,255,0.5);
+    }
+    .proceed-btn:hover{
+        background:#ff00ff;
+        box-shadow:0 0 25px rgba(255,0,255,0.6);
+    }
+
+    .footer{
+        margin-top:40px;
+        font-size:14px;
+        opacity:.8;
+    }
+
+    @keyframes fadeIn{
+        from{opacity:0;transform:translateY(30px);}
+        to{opacity:1;transform:translateY(0);}
+    }
+</style>
+</head>
+
+<body>
+<div class="card">
+    <h1>Sponsored by Ashton</h1>
+    <h3>Innovation. Precision. Elite Support.</h3>
+
+    <div class="row">
+        <div class="item">
+            <div class="badge">⚙ Quantum AI Systems</div>
+            <p>Powered by Ashton — enhancing predictive accuracy and neural performance under ultra-low latency environments.</p>
+        </div>
+        <div class="item">
+            <div class="badge">🎮 NeoGaming Industries</div>
+            <p>Partnership certified for esports enhancement, realtime hit detection & hyper-responsive mechanics.</p>
+        </div>
+        <div class="item">
+            <div class="badge">🚀 VelocityMotion Labs</div>
+            <p>Research backed by Ashton, developing trajectory physics and reaction-time optimization tech.</p>
+        </div>
+
+        <div class="item">
+            <div class="badge">🏆 2025 Digital Excellence Award</div>
+            <p>Recognized for outstanding advancement in interactive AI gaming design & player engagement.</p>
+        </div>
+        <div class="item">
+            <div class="badge">📡 Hologram Display Network</div>
+            <p>Simulation-based projection panels co-funded by Ashton for immersive 4D visual experience.</p>
+        </div>
+        <div class="item">
+            <div class="badge">🧬 BioLogic Software Division</div>
+            <p>Collaborating on next-gen neural control algorithms, powered and sponsored by Ashton.</p>
+        </div>
+    </div>
+
+    <a href="https://ashtonlekhongkai-max.github.io/Target-shooting/" class="proceed-btn">Proceed to Game</a>
+
+    <div class="footer">© 2025 Sponsored by Ashton • All technologies listed are for demonstration & showcase purposes.</div>
+</div>
+</body>
+</html>
